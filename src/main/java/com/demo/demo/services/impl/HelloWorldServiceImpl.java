@@ -8,6 +8,6 @@ public class HelloWorldServiceImpl implements HelloWorldService {
 
     @Override
     public String getHelloMessage() {
-        return "Hello, World! from Service Implementation. from pacific claims";
+        return "Hello, World! from Service Implementation. from asiaSlip";
     }
 }
